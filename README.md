@@ -919,3 +919,78 @@ where A* global planning is introduced.
 ## Author
 
 sueliman Diabat
+
+---
+
+## Visual Results
+
+### Collision Heatmap
+
+The collision heatmap compares the collision rate for each controller and safety-layer combination.
+
+![Collision Heatmap](results/heatmap_collision_controller_safety.png)
+
+---
+
+### Success Heatmap
+
+The success heatmap shows whether the robot was able to reach the goal under different controller and safety-layer combinations.
+
+![Success Heatmap](results/heatmap_success_controller_safety.png)
+
+---
+
+### Tracking RMSE Heatmap
+
+This heatmap shows the trajectory tracking error. A lower value means better tracking, but low tracking error alone does not guarantee safety.
+
+![Tracking RMSE Heatmap](results/heatmap_tracking_rmse_controller_safety.png)
+
+---
+
+### Energy Proxy Heatmap
+
+This heatmap compares the approximate control effort for different methods.
+
+![Energy Proxy Heatmap](results/heatmap_energy_proxy_controller_safety.png)
+
+---
+
+### Collision by LiDAR Fault Mode
+
+This plot shows how different LiDAR faults affect the collision rate.
+
+![Collision by Fault Mode](results/collision_by_fault.png)
+
+---
+
+### Success by LiDAR Fault Mode
+
+This plot shows the success rate under different LiDAR degradation cases.
+
+![Success by Fault Mode](results/success_by_fault.png)
+
+---
+
+### Minimum Safety Margin by Fault Mode
+
+This plot shows the closest distance margin between the robot and obstacles under different sensor faults.
+
+![Minimum Safety Margin](results/min_safety_margin_by_fault.png)
+
+---
+
+### Example Executed Trajectory
+
+Example trajectory using MPC-Lite with the CBF-like safety layer under LiDAR delay.
+
+![Example Trajectory](results/trajectory_mpc_lite_cbf_like_delay.png)
+
+---
+
+### Animation
+
+The animation shows the robot tracking the reference trajectory while reacting to obstacles and faulty LiDAR measurements.
+
+![Fault-Tolerant Safe Tracking Animation](results/fault_tolerant_safe_tracking_animation.gif)
+
